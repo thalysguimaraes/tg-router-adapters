@@ -327,8 +327,8 @@ export const MODELS = {
   deepseek: "opencode-go/deepseek-v4.1-flash",
   glm: "opencode-go/glm-5.3-flash",
   fable: "anthropic/claude-fable-5-1",
-  sonnet: "anthropic/claude-sonnet-5",
-  opus: "anthropic/claude-opus-5-5",
+  sonnet: "anthropic/claude-sonnet-5-6",
+  opus: "anthropic/claude-opus-5-6",
 } as const;
 
 const TIERS: RouteTier[] = ["mechanical", "bounded", "execution", "complex", "premium"];

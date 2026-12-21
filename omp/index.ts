@@ -27,7 +27,7 @@ import { PROBE_FIXTURE_VERSION } from '../core/roster-probe';
 const installNineRouter=installNineRouterBundle as (pi:unknown,options:{root:string;nativeStreamSimple:unknown;log:(event:string,data?:unknown)=>void})=>NineRouterController;
 
 const VERSION='1.3.0';
-const REFS=['openai-codex/gpt-6-astra','openai-codex/gpt-6-sol','openai-codex/gpt-6-luna','anthropic/claude-fable-5-1','anthropic/claude-sonnet-5','anthropic/claude-opus-5-5','opencode-go/deepseek-v4.1-flash','opencode-go/glm-5.3-flash'];
+const REFS=['openai-codex/gpt-6-astra','openai-codex/gpt-6-sol','openai-codex/gpt-6-luna','anthropic/claude-fable-5-1','anthropic/claude-sonnet-5-6','anthropic/claude-opus-5-6','opencode-go/deepseek-v4.1-flash','opencode-go/glm-5.3-flash'];
 const BACKUPS=['openrouter/openai/gpt-6-astra'];
 /** After three consecutive classifier transport failures, stop calling it for this long. */
 const CLASSIFIER_BACKOFF_MS=120_000;
